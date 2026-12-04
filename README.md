@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 Hi there! My name is **Wolf**, **Dragon** or **Dingo**! I enjoy code, art, roleplaying and writing. I use she/her pronouns.
-You can see me on my YouTube https://www.youtube.com/@DingoDragonProductions or my Scratch https://www.scratch.mit.edu/users/wolf8334
+You can see me on my YouTube https://www.youtube.com/@DingoDragonProductions or my Scratch https://scratch.mit.edu/users/wolf8334
